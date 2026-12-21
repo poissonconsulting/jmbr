@@ -10,6 +10,7 @@ jobs:
   test-coverage:
     uses: poissonconsulting/.github/.github/workflows/test-coverage.yaml@v1
     with:
+      jags: true
       cmdstan: false
       tex: false
       private: false
